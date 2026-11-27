@@ -29,3 +29,7 @@ Android exact-alarm and notification behavior depends on device settings and run
 ## Verification and licensing
 
 No build or automated-test result is claimed for this portfolio release. The source and bundled sound assets are provided without a separate license file; no reuse license is granted by this repository.
+
+## Source archive
+
+Download the complete Flutter source package: [alarmme.zip](./alarmme.zip).
